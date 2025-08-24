@@ -1,0 +1,18 @@
+<div class="navbar">
+  <div class="logo">OrganaEvent</div>
+  <div class="nav-links">
+    <button routerLink="/accueil-employe">Accueil</button>
+    <button routerLink="/evenement">Événements</button>
+    <button routerLink="/mon-avis">Mes Avis</button>
+    <button  routerLink="/se-connecter" class="logout">Déconnexion</button>
+  </div>
+</div>
+<div class="avis-container">
+  <h2>Mes Avis</h2>
+
+  <div class="avis-card" *ngFor="let avis of avisList">
+    <h3>{{ avis.user }}</h3>
+    <p class="commentaire">"{{ avis.commentaire }}"</p>
+    <p class="note">⭐ {{ avis.note }}/5</p>
+  </div>
+</div>

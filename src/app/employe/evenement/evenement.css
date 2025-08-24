@@ -1,0 +1,134 @@
+/* Navbar */
+.navbar {
+  background: #2e7d32;
+  padding: 12px 40px;
+  display: flex;
+  flex-wrap: wrap;           /* Pour s’adapter sur petit écran */
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 12px;
+  margin: 10px;
+}
+
+.logo {
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;           /* Les liens passent à la ligne si nécessaire */
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li a {
+  color: black;
+  background: #f9f9f9;
+  padding: 6px 14px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.menu li a.logout {
+  background: #2e7d32;
+  border: 2px solid white;
+  color: white;
+}
+
+/* Container */
+.container {
+  padding: 20px;
+  text-align: center;
+}
+
+/* Cartes événements */
+.cards {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;           /* Flexible pour mobile */
+  margin-top: 20px;
+}
+
+.card {
+  background: #f1f1f1;
+  padding: 15px;
+  border-radius: 12px;
+  flex: 1 1 250px;           /* Flexible selon largeur écran */
+  max-width: 300px;
+  text-align: left;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.card .title {
+  background: #2e7d32;
+  color: white;
+  text-align: center;
+  padding: 6px;
+  border-radius: 12px;
+}
+
+.card .image {
+  background: #fff;
+  border: 1px solid #ccc;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 10px 0;
+  border-radius: 6px;
+}
+
+.card .image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.status {
+  background: #2e7d32;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 15px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.voir-plus {
+  background: #2e7d32;
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 20px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+/* MEDIA QUERIES pour mobile */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .cards {
+    flex-direction: column;    /* Les cartes passent en colonne sur mobile */
+    align-items: center;
+  }
+
+  .card {
+    max-width: 90%;            /* Réduit la taille sur mobile */
+  }
+
+  .menu {
+    justify-content: center;
+  }
+}

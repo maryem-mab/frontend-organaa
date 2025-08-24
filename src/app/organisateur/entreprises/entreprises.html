@@ -1,0 +1,29 @@
+<div class="container">
+  <h2>Liste des entreprises:</h2>
+
+  <button class="btn-add" (click)="ajouterEntreprise()">+ Ajouter entreprise</button>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Nom :</th>
+        <th>Email :</th>
+        <th>Téléphone :</th>
+        <th>Statut :</th>
+        <th>Actions :</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let entreprise of entreprises">
+        <td>{{ entreprise.nom }}</td>
+        <td>{{ entreprise.email }}</td>
+        <td>{{ entreprise.telephone }}</td>
+        <td>{{ entreprise.statut }}</td>
+        <td>
+          <button class="btn-edit" (click)="modifierEntreprise(entreprise)">Modifier</button>
+          <button class="btn-delete" (click)="supprimerEntreprise(entreprise)">Supprimer</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

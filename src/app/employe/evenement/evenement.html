@@ -1,0 +1,29 @@
+<!-- Barre de navigation -->
+<nav class="navbar">
+  <div class="logo">OrganaEvent</div>
+  <ul class="menu">
+    <li><a routerLink="/accueil-employe" routerLinkActive="active">Accueil</a></li>
+    <li><a routerLink="/evenement">Événements</a></li>
+    <li><a routerLink="/mon-avis">Mes Avis</a></li>
+    <li><a routerLink="/se-connecter" class="logout">Déconnexion</a></li>
+  </ul>
+</nav>
+
+<!-- Contenu -->
+<div class="container">
+  <h2>tous les évènements :</h2>
+
+  <div class="cards">
+    <div class="card" *ngFor="let event of events">
+      <h3 class="title">{{ event.name }}</h3>
+      <div class="image">Image</div>
+      <p><strong>Lieu :</strong> {{ event.place }}</p>
+<p><strong>Description :</strong> {{ event.description }}</p>
+<p><strong>Nb de places :</strong> {{ event.nbPlaces }}</p>
+
+      <button class="status">Confirmé/Annulé</button>
+    </div>
+  </div>
+
+  <button class="voir-plus">Voir Plus</button>
+</div>

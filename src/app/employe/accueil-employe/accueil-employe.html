@@ -1,0 +1,27 @@
+<div class="navbar">
+  <div class="logo">OrganaEvent</div>
+  <div class="nav-links">
+    <button routerLink="/accueil-employe">Accueil</button>
+    <button routerLink="/evenement">Événements</button>
+    <button routerLink="/mon-avis">Mes Avis</button>
+    <button  routerLink="/se-connecter" class="logout">Déconnexion</button>
+  </div>
+</div>
+
+<!-- Contenu principal -->
+<div class="container">
+  <div class="texte-gauche">
+    <h1>Bienvenue {{ employeNom }} 👋</h1>
+    <p class="presentation">
+      Bienvenue sur la plateforme <strong>OrganaEvent</strong> 🎉.<br>
+      Ici, vous pouvez explorer les événements proposés par votre entreprise, 
+      réserver votre place et donner votre avis après participation.  
+      Votre retour est important pour améliorer l’organisation et la qualité des événements.
+    </p>
+  </div>
+
+  <!-- Image à droite -->
+  <div class="image-droite">
+    <img src="assets/image.jpg" alt="Employé" />
+  </div>
+</div>

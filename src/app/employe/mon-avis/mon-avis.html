@@ -1,0 +1,23 @@
+<div class="navbar">
+  <div class="logo">OrganaEvent</div>
+  <div class="nav-links">
+    <button routerLink="/accueil-employe">Accueil</button>
+    <button routerLink="/evenement">Événements</button>
+    <button routerLink="/mon-avis">Mes Avis</button>
+    <button  routerLink="/se-connecter" class="logout">Déconnexion</button>
+  </div>
+</div>
+
+<div class="avis-container">
+  <h2>Avis</h2>
+  <div class="stars">
+    <span *ngFor="let star of stars; let i = index"
+          (click)="selectStar(i+1)"
+          [class.filled]="i < selectedStars">★</span>
+  </div>
+
+  <textarea placeholder="Écrire votre avis..."
+            [(ngModel)]="avisText"></textarea>
+
+  <button class="add-btn" (click)="ajouterAvis()">Ajouter</button>
+</div>

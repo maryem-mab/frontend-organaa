@@ -1,0 +1,101 @@
+/* Navbar */
+.navbar {
+  background-color: #2e7d32;
+  display: flex;
+  flex-wrap: wrap;          /* Pour que la navbar s’adapte */
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  border-radius: 30px;
+  margin: 10px;
+}
+
+.logo {
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;          /* Les boutons passent à la ligne si nécessaire */
+  gap: 10px;
+}
+
+.nav-links button {
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: none;
+  background-color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.nav-links .logout {
+  background-color: black;
+  color: white;
+}
+
+/* Contenu */
+.container {
+  display: flex;
+  flex-wrap: wrap;          /* Permet aux éléments de passer à la ligne sur petit écran */
+  align-items: center;
+  justify-content: space-between;
+  margin: 50px;
+  gap: 20px;                /* Espace entre texte et image */
+}
+
+/* Texte à gauche */
+.texte-gauche {
+  flex: 1 1 300px;          /* Flexible, minimum 300px */
+  text-align: left;
+}
+
+.presentation {
+  font-size: 18px;
+  margin-top: 15px;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Image à droite */
+.image-droite {
+  flex: 1 1 300px;          /* Flexible */
+  text-align: right;
+}
+
+.image-droite img {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+/* MEDIA QUERIES pour responsive */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;  /* Texte au-dessus, image en dessous */
+    align-items: center;
+    margin: 20px;
+  }
+
+  .texte-gauche, .image-droite {
+    text-align: center;
+  }
+
+  .image-droite img {
+    max-width: 80%;          /* Réduit la taille de l’image sur mobile */
+    margin-top: 20px;
+  }
+
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .nav-links {
+    justify-content: center;
+  }
+}

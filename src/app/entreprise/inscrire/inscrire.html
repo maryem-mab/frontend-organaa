@@ -1,0 +1,36 @@
+<div class="signup-container">
+    <h2 class="signup-title">S'inscrire</h2>
+    
+    <form class="signup-form" #signupForm="ngForm" (ngSubmit)="onSubmit(signupForm)">
+        <div class="form-group">
+            <label for="companyName">Nom entreprise</label>
+            <input type="text" id="companyName" class="form-control" name="companyName" ngModel required>
+        </div>
+        
+        <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" class="form-control" name="email" ngModel required>
+        </div>
+        
+        <div class="form-group">
+            <label for="password">Mot de passe</label>
+            <input type="password" id="password" class="form-control" name="password" ngModel required>
+        </div>
+        
+        <div class="form-group">
+            <label for="phone">Téléphone</label>
+            <input type="tel" id="phone" class="form-control" name="phone" ngModel required>
+        </div>
+        
+        <div class="form-group">
+            <label for="activityDomain">Domaine d'activité</label>
+            <input type="text" id="activityDomain" class="form-control" name="activityDomain" ngModel required>
+        </div>
+        
+        <button type="submit" class="btn-primary">Join Us</button>
+    </form>
+    
+    <div class="login-link">
+        Vous avez déjà un compte ! <a routerLink="/login">Se connecter</a>
+    </div>
+</div>

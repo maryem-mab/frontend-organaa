@@ -1,0 +1,87 @@
+/* Navbar */
+.navbar {
+  background-color: #2e7d32;
+  display: flex;
+  flex-wrap: wrap;          /* Pour que la navbar s’adapte */
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  border-radius: 30px;
+  margin: 10px;
+}
+
+.logo {
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;          /* Les boutons passent à la ligne si nécessaire */
+  gap: 10px;
+}
+
+.nav-links button {
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: none;
+  background-color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.nav-links .logout {
+  background-color: black;
+  color: white;
+}
+
+.grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #e6e6e6;
+  border-radius: 12px;
+  padding: 16px;
+  width: 280px;
+}
+
+.card-title {
+  background: #2e7d4f;
+  color: white;
+  text-align: center;
+  padding: 6px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+}
+
+.card-img {
+  background: white;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.card-info {
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.btn {
+  padding: 8px 16px;
+  background: #2e7d4f;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.more {
+  text-align: center;
+  margin-top: 20px;
+}

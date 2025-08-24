@@ -1,0 +1,29 @@
+<div class="container">
+  <h2>Mes événements</h2>
+
+  <button class="btn-add" (click)="creerEvenement()">+ Créer un événement</button>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Nom</th>
+        <th>Date</th>
+        <th>Lieu</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let evenement of evenements">
+        <td>{{ evenement.nom }}</td>
+        <td>{{ evenement.date }}</td>
+        <td>{{ evenement.lieu }}</td>
+        <td>
+          <button class="btn-delete" (click)="supprimerEvenement(evenement)">Supprimer</button>
+          <button class="btn-edit" (click)="modifierEvenement(evenement)">Modifier</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <button class="btn-list">liste d’événements</button>
+</div>
