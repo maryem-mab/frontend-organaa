@@ -1,27 +1,93 @@
 <div class="navbar">
   <div class="logo">OrganaEvent</div>
   <div class="nav-links">
-    <button routerLink="/accueil-employe">Accueil</button>
-    <button routerLink="/evenement">Événements</button>
-    <button routerLink="/mon-avis">Mes Avis</button>
-    <button  routerLink="/se-connecter" class="logout">Déconnexion</button>
+    <button routerLink="/organisateur/-accueil">Accueil</button>
+    <button routerLink="/organisateur/evenements">Événements</button>
+    <button routerLink="/organisateur/entreprises">Entreprise</button>
+    <button routerLink="/organisateur/statistiques">Statistiques</button>
+    <button  routerLink="/employe/se-connecter" class="logout">se connecter</button>
   </div>
 </div>
+<br>
 <section class="hero">
   <div class="hero-text">
-    <h1>Où les organisateurs d’événements grandissent</h1>
+    <h1>Où les organisateurs d’événements grandissent</h1> <br>
     <p>
       La plateforme tout-en-un de billetterie et de découverte,
        utilisée par des millions d’organisateurs et de participants à travers le monde.
     </p>
+    <br><br><br><br>
 
-    <button class="btn">Voir les événements</button>
+    <button routerLink="/organisateur/entreprises" class="btn">Voir les événements</button>
   </div>
 
   <div class="hero-img">
     <img
-      src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=1200&auto=format&fit=crop"
+      src="assets/r.jpg"
       alt="Réunion d'équipe"
     />
   </div>
 </section>
+<section class="valeurs">
+  <div class="container">
+    <div class="valeurs-image">
+      <img src="assets/satisfaction.jpg" alt="Satisfaction clients">
+    </div>
+    <div class="valeurs-text">
+      <h2>NOS VALEURS</h2>
+      <div class="valeur">
+        <h3>L'écoute</h3>
+        <p>Comprendre nos clients est la clé de notre réussite. C'est aussi savoir être attentif aux évolutions des technologies pour mieux vous conseiller.</p>
+      </div>
+      <div class="valeur">
+        <h3>La passion</h3>
+        <p>Forte de son équipe jeune, passionnée et dynamique qui fait de la publicité un outil de communication efficace au service de votre notoriété et votre image de marque.</p>
+      </div>
+      <div class="valeur">
+        <h3>La satisfaction Clients</h3>
+        <p>La créativité gouverne nos réflexions pour vos apporter les solutions les plus adaptées et les plus distinctives pour satisfaire vos besoins.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="solutions">
+  <h2 class="title">Nos Solutions</h2>
+  <div class="solution-grid">
+
+    <div class="solution-item">
+      <img src="assets/labsolue.jpg" alt="L'Absolue">
+      <h3>L'ABSOLUE</h3>
+      <p>Une planification complète de vos événements de A à Z.<br>
+         Services Complet : Coordination de tous les aspects de l'organisation.</p>
+    </div>
+
+    <div class="solution-item">
+      <img src="assets/c.jpg" alt="À la carte">
+      <h3>A LA CARTE</h3>
+      <p>Une planification personnalisée répondant à vos besoins.<br>
+         Spécifiez vos besoins exacts et nous réaliserons votre événement selon vos envies.</p>
+    </div>
+
+    <div class="solution-item">
+      <img src="assets/consultante.jpg" alt="Consultation">
+      <h3>LA CONSULTATION</h3>
+      <p>Pour ceux qui préfèrent planifier leur propre événement, mais avec notre accompagnement et conseils d'expert.</p>
+    </div>
+
+    <div class="solution-item">
+      <img src="assets/image.jpg" alt="Coordination">
+      <h3>LA COORDINATION</h3>
+      <p>Pour ceux qui souhaitent profiter de leur journée sans se soucier de la planification. 
+         Nous assurons que tout soit parfait en prenant l’organisation en main à 100%.</p>
+    </div>
+
+    <div class="solution-item">
+      <img src="assets/evt.jpg" alt="Services en plus">
+      <h3>NOS SERVICES EN PLUS</h3>
+      <p>Profitez aussi de partenaires selon vos besoins (Traiteurs, Décorations, musique, animation, photographie, vidéos, hôtesses d’accueil...)</p>
+    </div>
+
+  </div>
+</section>
+
+

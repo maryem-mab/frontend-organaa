@@ -1,17 +1,22 @@
 <div class="navbar">
   <div class="logo">OrganaEvent</div>
-  <div class="nav-links">
-    <button routerLink="/accueil-employe">Accueil</button>
-    <button routerLink="/evenement">Événements</button>
-    <button routerLink="/mon-avis">Mes Avis</button>
-    <button  routerLink="/se-connecter" class="logout">Déconnexion</button>
+  <div class="hamburger" (click)="toggleMenu()">&#9776;</div>
+  <div class="nav-links" [class.active]="menuActive">
+    <button routerLink="/entreprise/accueil-entreprise">Accueil</button>
+    <button routerLink="/entreprise/evenements">Événements</button>
+    <button routerLink="/entreprise/avis-client">Avis Client</button>
+    <button routerLink="/entreprise/reservations">Reservations</button>
+    <button routerLink="/employe/se-connecter" class="logout">Déconnexion</button>
   </div>
 </div>
+
 <h2>Tous les événements :</h2>
 <div class="grid">
   <div class="card" *ngFor="let e of events">
     <div class="card-title">{{ e.nom }}</div>
-    <div class="card-img">Image</div>
+    <div class="card-img">
+      <img [src]="e.image || 'https://via.placeholder.com/280x140'" alt="{{ e.nom }}">
+    </div>
     <div class="card-info">
       <p><b>Date:</b> {{ e.date }}</p>
       <p><b>Lieu:</b> {{ e.lieu }}</p>
@@ -22,6 +27,3 @@
   </div>
 </div>
 
-<div class="more">
-  <button class="btn">Voir plus</button>
-</div>

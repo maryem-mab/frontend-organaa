@@ -13,10 +13,6 @@ events = [
     { id: 3, name: 'Séminaire Marketing', place: 'Sousse', description: 'Techniques avancées en marketing digital.', nbPlaces: 40, registered: false },
     { id: 4, name: 'Hackathon Startups', place: 'Tunis', description: 'Compétition de 48h pour créer des projets innovants.', nbPlaces: 60, registered: false }
   ];
-
-
-
-
   register(event: any) {
     event.registered = true;
     alert(`✅ Vous êtes inscrit à l'événement : ${event.name}`);

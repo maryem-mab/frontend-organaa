@@ -1,0 +1,21 @@
+<h3 style="text-align:center; margin-bottom:20px;">Créer un événement :</h3>
+<div class="form-container">
+  <form [formGroup]="eventForm" (ngSubmit)="onSubmit()">
+    <label for="title">Titre de l’événement :</label>
+    <input id="title" formControlName="title" type="text" placeholder="Entrez le titre" />
+
+    <label for="date">Date :</label>
+    <input id="date" formControlName="date" type="date" />
+
+    <label for="location">Lieu :</label>
+    <input id="location" formControlName="location" type="text" placeholder="Entrez le lieu" />
+
+    <label for="description">Description :</label>
+    <textarea id="description" formControlName="description" placeholder="Entrez la description"></textarea>
+
+    <label for="seats">Nombre de places :</label>
+    <input id="seats" formControlName="seats" type="number" placeholder="0" />
+
+    <button type="submit">Ajouter</button>
+  </form>
+</div>

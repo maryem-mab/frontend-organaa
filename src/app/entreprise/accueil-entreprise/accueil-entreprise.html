@@ -1,12 +1,15 @@
 <div class="navbar">
   <div class="logo">OrganaEvent</div>
   <div class="nav-links">
-    <button routerLink="/accueil-employe">Accueil</button>
-    <button routerLink="/evenement">Événements</button>
-    <button routerLink="/mon-avis">Mes Avis</button>
-    <button  routerLink="/se-connecter" class="logout">Déconnexion</button>
+    <button routerLink="/entreprise/accueil-entreprise">Accueil</button>
+    <button routerLink="/entreprise/evenements">Événements</button>
+    <button routerLink="/entreprise/avis-client">Avis Client</button>
+    <button  routerLink="/entreprise/reservations">Reservations</button>
+    <button  routerLink="/employe/se-connecter" class="logout">se connecter</button>
   </div>
-</div>
+</div><br>
+<br>
+<br>
 <section class="hero">
   <div class="hero-text">
     <h1>Boostez vos événements et votre réseau.</h1>
@@ -15,7 +18,7 @@
       organisation, billetterie et visibilité mondiale pour votre entreprise.
     </p>
 
-    <button class="btn">Voir les événements</button>
+    <button routerLink="/entreprise/evenements" class="btn">Voir les événements</button>
   </div>
 
   <div class="hero-img">

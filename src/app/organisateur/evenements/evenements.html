@@ -1,7 +1,17 @@
+<div class="navbar">
+  <div class="logo">OrganaEvent</div>
+  <div class="nav-links">
+    <button routerLink="/organisateur/accueil">Accueil</button>
+    <button routerLink="/organisateur/evenements">Événements</button>
+    <button routerLink="/organisateur/entreprises">Entreprise</button>
+    <button routerLink="/organisateur/statistiques">Statistiques</button>
+    <button  routerLink="/employe/se-connecter" class="logout">Déconnexion</button>
+  </div>
+</div>
 <div class="container">
   <h2>Mes événements</h2>
 
-  <button class="btn-add" (click)="creerEvenement()">+ Créer un événement</button>
+  <button routerLink="/organisateur/cree-evenements" class="btn-add" >+ Créer un événement</button>
 
   <table>
     <thead>
@@ -24,6 +34,4 @@
       </tr>
     </tbody>
   </table>
-
-  <button class="btn-list">liste d’événements</button>
 </div>

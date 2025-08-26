@@ -13,12 +13,15 @@ interface Evenement {
 export class Evenements {
 evenements: Evenement[] = [
     { nom: 'Conférence Tech 2025', date: '2025-09-01', lieu: 'Tunis' },
-    { nom: 'Atelier Innovation', date: '2025-10-15', lieu: 'Sfax' }
+    { nom: 'Atelier Innovation', date: '2025-10-15', lieu: 'Sfax' },
+    { nom: 'Atelier d information', date: '2025-8-15', lieu: 'Sousse' },
+    { nom: 'Conference Tech 2025', date: '2025-8-27', lieu: 'France' }
+
   ];
 
   creerEvenement() {
-    alert('Formulaire création événement à implémenter');
-  }
+    alert('Formulaire création événement à implémenter');}
+  
 
   modifierEvenement(e: Evenement) {
     alert('Modifier : ' + e.nom);

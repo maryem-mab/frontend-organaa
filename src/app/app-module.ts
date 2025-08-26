@@ -4,45 +4,26 @@ import { FormsModule } from '@angular/forms';
 import { AppRoutingModule } from './app-routing-module';
 import { App } from './app';
 import { SeConnecter } from './employe/se-connecter/se-connecter';
-import { MonAvis } from './employe/mon-avis/mon-avis';
 import { RouterModule } from '@angular/router';
-import { Evenement } from './employe/evenement/evenement';
-import { AccueilEmploye } from './employe/accueil-employe/accueil-employe';
-import { AccueilEntreprise } from './entreprise/accueil-entreprise/accueil-entreprise';
-import { Evenements } from './entreprise/evenements/evenements';
-import { Reservations } from './entreprise/reservations/reservations';
-import { AvisClient } from './entreprise/avis-client/avis-client';
-import { Inscrire } from './entreprise/inscrire/inscrire';
-import { Accueil } from './organisateur/accueil/accueil';
-import { Entreprises } from './organisateur/entreprises/entreprises';
 import { HttpClientModule } from '@angular/common/http';
+import { EmployeModule } from './employe/employe-module';
+import { EntrepriseModule } from './entreprise/entreprise-module';
+import { OrganisateurModule } from './organisateur/organisateur-module';
 
 @NgModule({
   declarations: [
-    App,
-    SeConnecter,
-    MonAvis,
-    Evenement,
-    AccueilEmploye,
-    AccueilEntreprise,
-    Evenements,
-    Reservations,
-    AvisClient,
-    Accueil,
-    Entreprises,
-    
+    App
   ],
   imports: [
     BrowserModule,
     AppRoutingModule,
     HttpClientModule,
-    Inscrire,
     FormsModule,
+    EmployeModule,
+    EntrepriseModule,
+    OrganisateurModule,
      RouterModule.forRoot([
       { path: '', component: SeConnecter },
-      { path: 'monavis', component: MonAvis },
-      { path: 'inscrire', component: Inscrire },
-      { path: '', redirectTo: '/inscrire', pathMatch: 'full' }
     ])
   ],
 

@@ -7,5 +7,5 @@ import { Component } from '@angular/core';
   styleUrl: './accueil-employe.css'
 })
 export class AccueilEmploye {
-employeNom: string = 'Maryem';
+employeNom: string = '';
 }

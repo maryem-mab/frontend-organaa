@@ -2,8 +2,7 @@
 .navbar {
   background-color: #2e7d32;
   display: flex;
-  flex-wrap: wrap;          /* Pour que la navbar s’adapte */
-  justify-content: space-between;
+  justify-content: space-between;  /* logo left, buttons right */
   align-items: center;
   padding: 12px 24px;
   border-radius: 30px;
@@ -18,17 +17,21 @@
 
 .nav-links {
   display: flex;
-  flex-wrap: wrap;          /* Les boutons passent à la ligne si nécessaire */
   gap: 10px;
 }
 
 .nav-links button {
-  padding: 8px 16px;
+  padding: 8px 10px;
   border-radius: 20px;
   border: none;
   background-color: white;
   font-weight: bold;
   cursor: pointer;
+  transition: 0.3s;
+}
+
+.nav-links button:hover {
+  background-color: #d4d4d4;
 }
 
 .nav-links .logout {
@@ -36,13 +39,23 @@
   color: white;
 }
 
+/* Hero */
 .hero {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr 1fr; /* texte + image côte à côte */
   gap: 24px;
   padding: 30px;
   background: #e6e6e6;
   border-radius: 12px;
+  align-items: center;
+}
+
+.hero-text {
+  order: 1; /* texte en premier */
+}
+
+.hero-img {
+  order: 2; /* image en deuxième */
 }
 
 .hero-text h1 {
@@ -62,6 +75,7 @@
   border-radius: 12px;
 }
 
+/* Bouton */
 .btn {
   padding: 10px 20px;
   background: #2e7d4f;
@@ -69,4 +83,27 @@
   border: none;
   border-radius: 20px;
   cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #256c3a;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr; /* une seule colonne sur petit écran */
+    text-align: center;
+  }
+
+  .navbar {
+    justify-content: flex-start;
+    gap: 5px;
+  }
+
+  .nav-links {
+    flex-wrap: nowrap;
+    justify-content: center;
+  }
 }

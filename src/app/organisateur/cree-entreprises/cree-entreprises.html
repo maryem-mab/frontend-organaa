@@ -1,0 +1,18 @@
+<h3 style="text-align:center; margin-bottom:10px;">Ajouter une entreprise :</h3>
+<div class="form-container">
+  <form [formGroup]="companyForm" (ngSubmit)="onSubmit()">
+    <label>Nom d’entreprise :</label>
+    <input formControlName="name" type="text" />
+
+    <label>Email :</label>
+    <input formControlName="email" type="email" />
+
+    <label>Lieu :</label>
+    <input formControlName="location" type="text" />
+
+    <label>Description :</label>
+    <textarea formControlName="description"></textarea>
+
+    <button type="submit">Ajouter</button>
+  </form>
+</div>

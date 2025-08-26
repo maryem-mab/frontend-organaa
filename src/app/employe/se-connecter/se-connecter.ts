@@ -8,23 +8,31 @@ import { Router } from '@angular/router';
   templateUrl: './se-connecter.html',
   styleUrl: './se-connecter.css'
 })
-export class SeConnecter  {
+export class SeConnecter {
   nom: string = '';
   email: string = '';
   password: string = '';
   errorMessage: string = '';
 
   constructor(private router: Router) {}
-onSubmit() {
-    // Vérification simple avec ton compte
-    if ( this.nom === 'maryem mabrouk' && this.email === 'maryemmab48@gmail.com' && this.password === '123456') {
-      // Sauvegarde du user (optionnel)
-      localStorage.setItem('user', JSON.stringify({ email: this.email }));
-      // Redirection vers la page Employe
-      this.router.navigate(['/accueil-employe']); // remplacer par ta route exacte
+
+  onSubmit() {
+    const users = [
+      { nom: 'maryem', email: 'maryemmabrouk@gmail.com', password: '123456', role: 'employe', route: '/employe/accueil-employe' },
+      { nom: 'maryem', email: 'maryem@gmail.com', password: '123456', role: 'entreprise', route: '/entreprise/accueil-entreprise' },
+      { nom: 'organa', email: 'organa@gmail.com', password: '123456', role: 'organisateur', route: '/organisateur/accueil' }
+    ];
+
+    // Vérifier si utilisateur existe
+    const user = users.find(
+      u => u.nom === this.nom && u.email === this.email && u.password === this.password
+    );
+
+    if (user) {
+      localStorage.setItem('user', JSON.stringify({ email: user.email, role: user.role }));
+      this.router.navigate([user.route]);
     } else {
-      this.errorMessage = 'Email ou mot de passe incorrect';
+      this.errorMessage = 'Nom, email ou mot de passe incorrect';
     }
   }
-}
-  
+}  

@@ -1,7 +1,17 @@
+<div class="navbar">
+  <div class="logo">OrganaEvent</div>
+  <div class="nav-links">
+    <button routerLink="/organisateur/accueil">Accueil</button>
+    <button routerLink="/organisateur/evenements">Événements</button>
+    <button routerLink="/organisateur/entreprises">Entreprise</button>
+    <button routerLink="/organisateur/statistiques">Statistiques</button>
+    <button  routerLink="/employe/se-connecter" class="logout">Déconnexion</button>
+  </div>
+</div>
 <div class="container">
   <h2>Liste des entreprises:</h2>
 
-  <button class="btn-add" (click)="ajouterEntreprise()">+ Ajouter entreprise</button>
+  <button routerLink="/organisateur/cree-entreprises" class="btn-add" (click)="ajouterEntreprise()">+ Ajouter entreprise</button>
 
   <table>
     <thead>
@@ -20,7 +30,7 @@
         <td>{{ entreprise.telephone }}</td>
         <td>{{ entreprise.statut }}</td>
         <td>
-          <button class="btn-edit" (click)="modifierEntreprise(entreprise)">Modifier</button>
+          <button class="btn-edit" (click)="AccepterEntreprise(entreprise)">Accepter</button>
           <button class="btn-delete" (click)="supprimerEntreprise(entreprise)">Supprimer</button>
         </td>
       </tr>
